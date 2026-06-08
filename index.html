@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgentsLabz | GenAI Learning Workshop</title>
+    <meta name="description" content="A high-impact GenAI Learning Workshop helping students study smarter, improve retention, boost exam performance, and become future-ready learners.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Bebas+Neue&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ============================================================
+     FLOATING SOCIAL-PROOF BADGE
+     ============================================================ -->
+<div class="floating-badge" id="floatingBadge">
+  <button class="fb-close" onclick="document.getElementById('floatingBadge').style.display='none'">✕</button>
+  <span class="fb-dot"></span>
+  <span class="fb-yellow">Shreya from Mumbai</span> just booked her workshop session slot —
+  <strong>only 7 workshops left this month!</strong>
+</div>
+
+<!-- ============================================================
+     NAVBAR
+     ============================================================ -->
+<header id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+        <a href="#" class="logo">
+          <img src="https://res.cloudinary.com/dnurs843o/image/upload/v1780761528/Adobe_Logo_ffwzxn.png" 
+              alt="AgentsLabz Logo" 
+              class="logo-image">
+          <!-- <span class="logo-text">AgentsLabz</span> -->  <!-- Optional: Hide text if logo has text -->
+        </a>
+      <ul class="nav-links">
+        <li><a href="#for-whom">Who It's For</a></li>
+        <li><a href="#system">System</a></li>
+        <li><a href="#curriculum">Curriculum</a></li>
+        <li><a href="#testimonials">Stories</a></li>
+      </ul>
+      <a href="#contact" class="btn-primary">
+        Book FREE Workshop →
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-blob blob-1"></div>
+  <div class="hero-blob blob-2"></div>
+  <div class="hero-blob blob-3"></div>
+
+  <div class="container hero-content" style="padding-top:1.75rem; padding-bottom:4.5rem;">
+    <div class="hero-layout">
+
+      <!-- LEFT: Copy -->
+      <div>
+        <!-- Eyebrow + price -->
+        <div style="display:flex; align-items:center; gap:0.75rem; flex-wrap:wrap; margin-bottom:1.625rem;">
+          <div class="hero-tag reveal delay-1" style="margin-bottom:0;">
+            <span class="hero-tag-dot"></span>
+            <span style="font-size:0.7rem; font-weight:700; color:var(--blue); letter-spacing:0.07em; text-transform:uppercase;">AI-Powered Learning Transformation</span>
+          </div>
+          <span class="price-badge reveal delay-1">
+            ⚡ Free Only
+          </span>
+        </div>
+
+        <!-- Main heading -->
+        <h1 class="hero-heading reveal delay-2">
+          THE<br>
+          <span class="blue-word">FUTURE</span><br>
+          OF <span class="yellow-bar">LEARNING</span><br>
+          STARTS HERE
+        </h1>
+
+        <!-- Subheadline -->
+        <p class="hero-sub reveal delay-3">
+          A high-impact GenAI workshop built for <strong>Schools, Coaching Institutes, JEE &amp; NEET Aspirants,</strong> and Board Students who want to study smarter, retain more, and <em>outperform — not just survive</em> their exams.
+        </p>
+
+        <!-- CTAs -->
+        <div style="display:flex; gap:0.875rem; flex-wrap:wrap;" class="reveal delay-4">
+          <a href="#contact" class="btn-yellow">
+            Book FREE Workshop &nbsp;→
+          </a>
+          <a href="#curriculum" class="btn-ghost">
+            See Curriculum
+          </a>
+        </div>
+
+        <!-- Audience chips -->
+        <div class="hero-tags reveal delay-5">
+          <span class="hero-chip">📚 Classes 8–12</span>
+          <span class="hero-chip">⚗️ JEE</span>
+          <span class="hero-chip">🧬 NEET</span>
+          <span class="hero-chip">📝 Boards</span>
+          <span class="hero-chip">🏫 Schools &amp; Institutes</span>
+        </div>
+
+        <!-- Scroll hint -->
+        <div class="scroll-hint reveal delay-5">
+          <div class="scroll-arrow">↓</div>
+          <span>Scroll to explore</span>
+        </div>
+      </div>
+
+    <!-- RIGHT: Feature card + Workshop Banner -->
+          <div class="reveal-right">
+
+            <!-- New Compact Workshop Banner -->
+            <div class="hero-workshop-banner">
+              <div class="banner-label">
+                🔴 NEXT LIVE WORKSHOP
+              </div>
+              <div class="banner-date">
+                Wednesday, June 17 • 10:00 AM – 1:00 PM IST
+              </div>
+              <div style="margin-top:2px;margin-bottom:9px;font-size:18px;color:#64748b;"> ⏳ 3-Hour Live Interactive Workshop </div>
+
+              <div class="banner-countdown">
+                <div>
+                  <span id="heroDays">06</span>
+                  <small>DAYS</small>
+                </div>
+                <div>
+                  <span id="heroHours">12</span>
+                  <small>HRS</small>
+                </div>
+                <div>
+                  <span id="heroMinutes">18</span>
+                  <small>MIN</small>
+                </div>
+                <div>
+                  <span id="heroSeconds">22</span>
+                  <small>SEC</small>
+                </div>
+              </div>
+            </div>
+
+            <!-- Feature Card -->
+            <div class="hero-card">
+              <div class="info-block info-blue">
+                <p style="font-size:0.65rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; opacity:0.6; margin-bottom:5px;">Primary System</p>
+                <h3 style="font-size:1.175rem; font-weight:700; color:var(--white);">Study Smarter with AI</h3>
+                <p style="color:rgba(255,255,255,0.62); font-size:0.85rem; margin-top:5px; line-height:1.58;">AI-powered learning systems for faster understanding and lasting retention.</p>
+              </div>
+
+              <div class="info-row">
+                <div class="info-block info-yellow" style="margin:0;">
+                  <p style="font-size:0.65rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; opacity:0.52; margin-bottom:5px;">Technique</p>
+                  <h3 style="font-size:0.9375rem; font-weight:700;">Memory Science</h3>
+                </div>
+                <div class="info-block info-dark" style="margin:0;">
+                  <p style="font-size:0.65rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:rgba(255,255,255,0.42); margin-bottom:5px;">Method</p>
+                  <h3 style="font-size:0.9375rem; font-weight:700; color:var(--white);">Active Recall</h3>
+                </div>
+              </div>
+
+              <div class="info-block info-light" style="margin-bottom:0;">
+                <p style="font-size:0.65rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--slate-400); margin-bottom:5px;">Output</p>
+                <h3 style="font-size:0.9375rem; font-weight:700; color:var(--slate-800);">Personalized Study Plans</h3>
+                <p style="font-size:0.7875rem; color:var(--slate-500); margin-top:3px;">Workflows built around your goals and exam dates.</p>
+              </div>
+
+              <!-- Mini trust strip -->
+              <div style="display:flex; gap:1.25rem; margin-top:1.375rem; padding-top:1.375rem; border-top:1px solid var(--slate-100);">
+                <div style="text-align:center; flex:1;">
+                  <div style="font-family:var(--font-display); font-size:1.875rem; color:var(--blue); text-shadow:0 0 14px rgba(21,101,255,0.3);">6</div>
+                  <div style="font-size:0.6rem; font-weight:600; color:var(--slate-400); text-transform:uppercase; letter-spacing:0.08em;">Phases</div>
+                </div>
+                <div style="text-align:center; flex:1;">
+                  <div style="font-family:var(--font-display); font-size:1.875rem; color:var(--blue); text-shadow:0 0 14px rgba(21,101,255,0.3);">✓</div>
+                  <div style="font-size:0.6rem; font-weight:600; color:var(--slate-400); text-transform:uppercase; letter-spacing:0.08em;">Cert</div>
+                </div>
+                <div style="text-align:center; flex:1;">
+                  <div style="font-family:var(--font-display); font-size:1.875rem; color:var(--blue); text-shadow:0 0 14px rgba(21,101,255,0.3);">2x</div>
+                  <div style="font-size:0.6rem; font-weight:600; color:var(--slate-400); text-transform:uppercase; letter-spacing:0.08em;">Modes</div>
+                </div>
+                <div style="text-align:center; flex:1;">
+                  <div style="font-family:var(--font-display); font-size:1.875rem; color:var(--blue); text-shadow:0 0 14px rgba(21,101,255,0.3);">AI</div>
+                  <div style="font-size:0.6rem; font-weight:600; color:var(--slate-400); text-transform:uppercase; letter-spacing:0.08em;">Powered</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+<!-- ============================================================
+     URGENCY TICKER
+     ============================================================ -->
+<div id="urgency-bar">
+  <div class="ticker-wrap">
+    <span class="ticker-item">🔥 <strong>Workshop seats filling fast</strong> — 3 slots remaining this month</span>
+    <span class="ticker-item">⚡ Early registrations get priority scheduling</span>
+    <span class="ticker-item">🎓 <strong>100% interactive</strong> — no boring lectures</span>
+    <span class="ticker-item">📜 Completion certificate included for every student</span>
+    <span class="ticker-item">💰 <strong>Only FREE</strong> — seats limited, don't miss out</span>
+    <span class="ticker-item">🔥 <strong>Workshop seats filling fast</strong> — 3 slots remaining this month</span>
+    <span class="ticker-item">⚡ Early registrations get priority scheduling</span>
+    <span class="ticker-item">🎓 <strong>100% interactive</strong> — no boring lectures</span>
+    <span class="ticker-item">📜 Completion certificate included for every student</span>
+    <span class="ticker-item">💰 <strong>Only FREE</strong> — seats limited, don't miss out</span>
+  </div>
+</div>
+
+<!-- ============================================================
+     TRUST NUMBERS
+     ============================================================ -->
+<section id="trust">
+  <div class="container">
+    <div class="text-center reveal" style="margin-bottom:2.5rem;">
+      <div class="section-label" style="justify-content:center;">
+        <div class="blue-dot"></div>
+        <span class="label" style="color:var(--slate-400);">Proven Impact</span>
+      </div>
+      <h2 class="display-md">
+        Results students
+        <span class="yellow-underline">actually see</span>
+      </h2>
+    </div>
+    <div class="trust-grid">
+      <div class="trust-item reveal delay-1">
+        <div class="trust-num">500+</div>
+        <div class="trust-label">Students Trained</div>
+      </div>
+      <div class="trust-item reveal delay-2">
+        <div class="trust-num">40+</div>
+        <div class="trust-label">Institutes Served</div>
+      </div>
+      <div class="trust-item reveal delay-3">
+        <div class="trust-num">6</div>
+        <div class="trust-label">Learning Phases</div>
+      </div>
+      <div class="trust-item reveal delay-4">
+        <div class="trust-num">98%</div>
+        <div class="trust-label">Satisfaction Rate</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="glow-divider">
+
+<!-- ============================================================
+     WHO IS THIS FOR
+     ============================================================ -->
+<section id="for-whom">
+  <div class="whom-grid-bg"></div>
+  <div class="container" style="position:relative;z-index:1;">
+
+    <div class="text-center reveal" style="margin-bottom:1rem;">
+      <div class="section-label" style="justify-content:center;">
+        <div style="width:9px; height:9px; border-radius:50%; background:var(--yellow); display:inline-block; box-shadow:0 0 8px rgba(245,197,24,0.5);"></div>
+        <span class="label" style="color:rgba(255,255,255,0.38);">Target Audience</span>
+      </div>
+      <h2 class="display-lg" style="color:var(--white);">
+        Built for
+        <span style="color:var(--yellow); text-shadow:0 0 28px rgba(245,197,24,0.4);">ambitious</span><br>
+        learners
+      </h2>
+      <p style="color:rgba(255,255,255,0.42); max-width:500px; margin:0.875rem auto 0; font-size:0.9625rem; line-height:1.68;">
+        Whether you're a student chasing top ranks or an institution ready to lead in AI-powered education — this workshop is your unfair advantage.
+      </p>
+    </div>
+
+    <div class="whom-grid">
+      <div class="whom-card reveal delay-1">
+        <span class="whom-icon">🎓</span>
+        <div class="whom-title">Students (Classes 8–12)</div>
+        <div class="whom-sub">Board prep &amp; skill building</div>
+      </div>
+      <div class="whom-card reveal delay-2">
+        <span class="whom-icon">⚗️</span>
+        <div class="whom-title">JEE Aspirants</div>
+        <div class="whom-sub">Smart problem-solving &amp; retention</div>
+      </div>
+      <div class="whom-card reveal delay-3">
+        <span class="whom-icon">🧬</span>
+        <div class="whom-title">NEET Aspirants</div>
+        <div class="whom-sub">AI-assisted concept mastery</div>
+      </div>
+      <div class="whom-card reveal delay-2">
+        <span class="whom-icon">📝</span>
+        <div class="whom-title">Board Students</div>
+        <div class="whom-sub">Score-boosting revision systems</div>
+      </div>
+      <div class="whom-card reveal delay-3">
+        <span class="whom-icon">🏫</span>
+        <div class="whom-title">Schools</div>
+        <div class="whom-sub">Future-ready curriculum integration</div>
+      </div>
+      <div class="whom-card reveal delay-4">
+        <span class="whom-icon">🚀</span>
+        <div class="whom-title">Coaching Institutes</div>
+        <div class="whom-sub">AI-differentiated batch outcomes</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     STATS STRIP
+     ============================================================ -->
+<div id="stats-strip">
+  <div class="stat-cell reveal delay-1">
+    <div class="stat-num">6</div>
+    <div class="stat-desc">Learning Phases</div>
+  </div>
+  <div class="stat-cell reveal delay-2">
+    <div class="stat-num">100%</div>
+    <div class="stat-desc">Interactive Sessions</div>
+  </div>
+  <div class="stat-cell reveal delay-3">
+    <div class="stat-num">AI</div>
+    <div class="stat-desc">Powered System</div>
+  </div>
+  <div class="stat-cell reveal delay-1">
+    <div class="stat-num">✓</div>
+    <div class="stat-desc">Certificate Included</div>
+  </div>
+  <div class="stat-cell reveal delay-2">
+    <div class="stat-num">+</div>
+    <div class="stat-desc">Resource Kit</div>
+  </div>
+  <div class="stat-cell reveal delay-3">
+    <div class="stat-num">2</div>
+    <div class="stat-desc">Online &amp; Offline</div>
+  </div>
+</div>
+
+<!-- ============================================================
+     TRANSFORMATION SYSTEM
+     ============================================================ -->
+<section id="system">
+  <div class="container">
+
+    <div class="text-center reveal" style="max-width:680px; margin:0 auto 1rem;">
+      <div class="section-label" style="justify-content:center; margin-bottom:0.875rem;">
+        <div class="blue-dot"></div>
+        <span class="label" style="color:var(--slate-400);">The System</span>
+      </div>
+      <h2 class="display-lg">Not just another<br><span style="color:var(--blue); text-shadow:0 0 28px rgba(21,101,255,0.22);">AI workshop</span></h2>
+      <p style="color:var(--slate-500); margin-top:1rem; font-size:1rem; line-height:1.68;">
+        A complete learning transformation combining the three forces every high-performer needs: a brilliant teacher, an honest coach, and a relentless planner — all powered by AI.
+      </p>
+    </div>
+
+    <div class="system-grid">
+      <div class="system-card blue-card reveal delay-1" data-num="01">
+        <div class="system-icon">📘</div>
+        <h3>Teacher</h3>
+        <p>AI-powered explanations, intelligent concept clarity, and personalized content recommendations that adapt to how you think — not a one-size-fits-all lecture.</p>
+      </div>
+      <div class="system-card yellow-card reveal delay-2" data-num="02">
+        <div class="system-icon">📈</div>
+        <h3>Coach</h3>
+        <p>Real-time performance analytics, honest AI feedback loops, and targeted improvement strategies. Know exactly where you're weak before the exam does.</p>
+      </div>
+      <div class="system-card dark-card reveal delay-3" data-num="03">
+        <div class="system-icon">🗓️</div>
+        <h3>Planner</h3>
+        <p>Personalized study plans and daily task tracking that build momentum and eliminate last-minute panic. Consistent wins, compounding results.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CURRICULUM / 6 PHASES
+     ============================================================ -->
+<section id="curriculum">
+  <div class="container">
+
+    <div class="reveal" style="max-width:620px;">
+      <div class="section-label">
+        <div class="blue-dot"></div>
+        <span class="label" style="color:var(--slate-400);">6-Phase Curriculum</span>
+      </div>
+      <h2 class="display-lg">What you'll<br><span style="color:var(--blue); text-shadow:0 0 28px rgba(21,101,255,0.22);">master</span></h2>
+      <p style="color:var(--slate-500); margin-top:0.875rem; font-size:0.9875rem; line-height:1.68;">
+        Every phase is designed as a building block — from mindset to mastery — so students don't just attend a workshop, they leave with a complete operating system for learning.
+      </p>
+    </div>
+
+    <div class="curriculum-grid">
+      <div class="phase-card reveal delay-1">
+        <div class="phase-num">Phase 01</div>
+        <div class="phase-title">Learning Mindset Reset</div>
+        <div class="phase-desc">Rewire how you think about studying. Understand why traditional rote methods fail and how AI changes the equation.</div>
+        <div class="phase-badge">🧠</div>
+      </div>
+      <div class="phase-card reveal delay-2">
+        <div class="phase-num">Phase 02</div>
+        <div class="phase-title">Memory Architecture</div>
+        <div class="phase-desc">Apply spaced repetition, active recall, and interleaving — proven memory science translated into daily AI-assisted habits.</div>
+        <div class="phase-badge">🏗️</div>
+      </div>
+      <div class="phase-card reveal delay-3">
+        <div class="phase-num">Phase 03</div>
+        <div class="phase-title">AI as Your Study Partner</div>
+        <div class="phase-desc">Learn to prompt AI for concept explanations, self-testing, and gap analysis. Make ChatGPT your 24/7 tutor.</div>
+        <div class="phase-badge">🤖</div>
+      </div>
+      <div class="phase-card reveal delay-1">
+        <div class="phase-num">Phase 04</div>
+        <div class="phase-title">Personalized Study Planning</div>
+        <div class="phase-desc">Build a data-driven, exam-date-aligned study plan using AI tools. No more guessing what to study next.</div>
+        <div class="phase-badge">📅</div>
+      </div>
+      <div class="phase-card reveal delay-2">
+        <div class="phase-num">Phase 05</div>
+        <div class="phase-title">Performance Analytics</div>
+        <div class="phase-desc">Track your weak zones, monitor progress, and use AI feedback to course-correct before it's too late.</div>
+        <div class="phase-badge">📊</div>
+      </div>
+      <div class="phase-card reveal delay-3">
+        <div class="phase-num">Phase 06</div>
+        <div class="phase-title">Exam-Day Readiness</div>
+        <div class="phase-desc">High-pressure simulation, time management tactics, and the mental game — so you peak when it matters most.</div>
+        <div class="phase-badge">🎯</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOMO / SCARCITY SECTION
+     ============================================================ -->
+<section id="fomo">
+  <div class="fomo-bg-text">LIMITED</div>
+  <div class="container">
+    <div class="fomo-grid">
+
+      <!-- Left: Why now -->
+      <div class="reveal-left">
+        <div class="section-label">
+          <div style="width:9px; height:9px; border-radius:50%; background:var(--slate-900); display:inline-block;"></div>
+          <span class="label" style="color:rgba(0,0,0,0.46);">Why act now</span>
+        </div>
+        <h2 class="display-md" style="color:var(--slate-900); margin-bottom:1.375rem;">
+          Every week you wait<br>is a week your<br><span class="fomo-highlight">competitors don't.</span>
+        </h2>
+        <ul class="fomo-list">
+          <li>
+            <div class="fomo-check">✓</div>
+            <span>JEE &amp; NEET toppers are already using AI to study <strong>2x faster</strong> — are your students?</span>
+          </li>
+          <li>
+            <div class="fomo-check">✓</div>
+            <span>Schools that integrate AI learning now will attract the next generation of serious students.</span>
+          </li>
+          <li>
+            <div class="fomo-check">✓</div>
+            <span>Our batch size is capped to ensure personalized attention — <strong>waitlists form every cycle.</strong></span>
+          </li>
+          <li>
+            <div class="fomo-check">✓</div>
+            <span>Early registration locks your preferred date &amp; gets priority resource kit access.</span>
+          </li>
+        </ul>
+        <div style="margin-top:1.75rem;">
+          <a href="#contact" class="btn-primary">Reserve Your Spot — FREE →</a>
+        </div>
+      </div>
+
+      <!-- Right: Scarcity box -->
+      <div class="reveal-right">
+        <div class="scarcity-box">
+          <div class="seats-label">Remaining Slots · This Month</div>
+          <div class="seats-num" id="seatCount">7</div>
+          <p style="color:rgba(255,255,255,0.46); font-size:0.85rem; margin-top:0.375rem;">of 25 workshop slots</p>
+          <div class="progress-bar-wrap">
+            <div class="progress-bar-fill"></div>
+          </div>
+          <p style="color:rgba(255,255,255,0.3); font-size:0.72rem;">72% of slots claimed</p>
+          <a href="javascript:void(0)" class="btn-yellow" style="width:100%; justify-content:center; margin-top:1.375rem; display:flex;">
+            Book FREE Workshop →
+          </a>
+          <p style="color:rgba(255,255,255,0.22); font-size:0.72rem; margin-top:0.875rem;">100% FREE · No hidden fees</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     TESTIMONIALS
+     ============================================================ -->
+<section id="testimonials">
+  <div class="container">
+
+    <div class="text-center reveal" style="margin-bottom:1rem;">
+      <div class="section-label" style="justify-content:center;">
+        <div class="blue-dot"></div>
+        <span class="label" style="color:var(--slate-400);">Student Stories</span>
+      </div>
+      <h2 class="display-md">
+        Real results,<br><span style="color:var(--blue); text-shadow:0 0 28px rgba(21,101,255,0.22);">real students</span>
+      </h2>
+    </div>
+
+    <div class="testimonial-grid">
+
+      <div class="testimonial-card reveal delay-1">
+        <div class="star-row">★★★★★</div>
+        <div class="quote-mark">"</div>
+        <p class="testimonial-text">After the workshop I restructured my entire revision schedule using the AI planner. My mock scores jumped 28 marks in just three weeks. This isn't a workshop — it's a cheat code for studying.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">A</div>
+          <div>
+            <div class="author-name">Arjun Sharma</div>
+            <div class="author-role">JEE Aspirant · Delhi</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal delay-2">
+        <div class="star-row">★★★★★</div>
+        <div class="quote-mark">"</div>
+        <p class="testimonial-text">We ran the workshop for our Class 11 batch and saw an immediate improvement in how students prepared for weekly tests. Parents noticed the difference. We've now booked two more sessions.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:var(--yellow); color:var(--slate-900); box-shadow:0 0 12px rgba(245,197,24,0.3);">P</div>
+          <div>
+            <div class="author-name">Priya Nair</div>
+            <div class="author-role">Director · Achievers Coaching · Pune</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card reveal delay-3">
+        <div class="star-row">★★★★★</div>
+        <div class="quote-mark">"</div>
+        <p class="testimonial-text">I used to re-read chapters five times and still forget. The memory science phase alone changed everything. I now recall things I studied weeks ago. I wish I'd found this in Class 9.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:#22c55e; box-shadow:0 0 12px rgba(34,197,94,0.3);">R</div>
+          <div>
+            <div class="author-name">Riya Kapoor</div>
+            <div class="author-role">NEET Aspirant · Mumbai</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FINAL CTA
+     ============================================================ -->
+<section id="cta">
+  <div class="cta-glow"></div>
+  <div class="cta-glow-2"></div>
+  <div class="container cta-content reveal">
+    <div class="cta-pre">Limited Availability · FREE Only · Act Now</div>
+    <h2 class="cta-heading">
+      STOP STUDYING<br>HARDER.<br>START STUDYING<br><span class="yellow">SMARTER.</span>
+    </h2>
+    <p class="cta-sub">
+      Book your FREE workshop seat today — we'll show you exactly how the AgentsLabz system transforms results for students and institutions across India.
+    </p>
+    <div class="cta-btns">
+      <a href="#contact" class="btn-yellow">Book FREE Workshop →</a>
+      <a href="#curriculum" class="btn-white">View Full Curriculum</a>
+    </div>
+    <div class="guarantee-badge">
+      <span>🔒</span>
+      <span> FREE Workshop · Available online &amp; offline</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT FORM
+     ============================================================ -->
+<section id="contact"> 
+  <div class="container">
+    <div class="contact-grid">
+      <div class="reveal-left">
+        <div class="section-label"><div class="blue-dot"></div><span class="label">Get Started</span></div>
+        <h2 class="display-md" style="margin-bottom:1.125rem;">Let's talk about<br><span style="color:var(--blue);">your students.</span></h2>
+        <p style="color:var(--slate-500); max-width:460px;">Book your FREE workshop and we'll walk you through how AgentsLabz GenAI Workshop fits your needs — no hidden fees.</p>
+        <div style="margin-top:2.25rem; display:flex; flex-direction:column; gap:1.125rem;">
+          <div style="display:flex; gap:0.875rem;"><div style="width:38px; height:38px; background:var(--blue-pale); border-radius:9px; display:flex; align-items:center; justify-content:center;">📞</div><div><div style="font-weight:600;">Call / WhatsApp</div><div>+91 9372211899</div></div></div>
+          <div style="display:flex; gap:0.875rem;"><div style="width:38px; height:38px; background:var(--yellow-pale); border-radius:9px; display:flex; align-items:center; justify-content:center;">✉️</div><div><div style="font-weight:600;">Email Us</div><div>agentslabz123@gmail.com</div></div></div>
+          <div style="display:flex; gap:0.875rem;"><div style="width:38px; height:38px; background:var(--blue-pale); border-radius:9px; display:flex; align-items:center; justify-content:center;">📍</div><div><div style="font-weight:600;">Available Across India</div><div>Online & offline delivery modes</div></div></div>
+        </div>
+      </div>
+      <div class="reveal-right">
+        <form id="bookingForm" class="contact-form">
+          <div style="margin-bottom:1.5rem;"><span style="font-family:var(--font-display); font-size:1.625rem;">Book FREE Workshop</span><span class="price-badge" style="margin-left:0.5rem;">FREE</span><p style="color:var(--slate-400); font-size:0.85rem;">We'll respond within 2 business hours.</p></div>
+          <div class="form-row"><label class="form-label">Your Name *</label><input type="text" id="name" required class="form-input" placeholder="e.g. Rahul Sharma"></div>
+          <div class="form-row"><label class="form-label">Phone / WhatsApp *</label><input type="tel" id="phone" required class="form-input" placeholder="+91 98765 43210"></div>
+          <div class="form-row"><label class="form-label">Email Address *</label><input type="email" id="email" required class="form-input" placeholder="you@example.com"></div>
+          <div class="form-row"><label class="form-label">I am a… *</label><select id="role" required class="form-select"><option value="" disabled selected>Select your role</option><option>Student (Class 8–12)</option><option>JEE / NEET Aspirant</option><option>Parent</option><option>School / Institute Owner</option><option>Coaching Institute Director</option><option>Other</option></select></div>
+          <div class="form-row"><label class="form-label">Message (Optional)</label><textarea id="message" class="form-input" rows="3" placeholder="Tell us about your students or specific needs…"></textarea></div>
+          <button type="submit" class="btn-yellow" style="width:100%; justify-content:center;">Book My FREE Workshop →</button>
+          <p style="text-align:center; color:var(--slate-400); font-size:0.72rem; margin-top:0.875rem;">🔒 Your information is private and never shared.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+        <a href="#" class="logo">
+          <img src="https://res.cloudinary.com/dnurs843o/image/upload/v1780761528/Adobe_Logo_ffwzxn.png" 
+              alt="AgentsLabz Logo" 
+              class="logo-image-footer">
+        </a>
+      <div class="footer-copy">© 2025 AgentsLabz. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
